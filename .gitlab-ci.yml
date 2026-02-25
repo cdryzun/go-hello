@@ -1,0 +1,18 @@
+# GitLab CI configuration for go-hello service
+# Uses gitlab-ci-templates for standardized CI/CD
+
+# Include the Auto-DevOps template from GitHub
+include:
+  - remote: 'https://raw.githubusercontent.com/cdryzun/gitlab-ci-templates/open/templates/Auto-DevOps.gitlab-ci.yml'
+
+# Project-specific variables
+variables:
+  # Build command - compile Go application
+  BUILD_SHELL: "go build -o app ./..."
+
+  # Optional: Override default settings
+  # APP_NAME: "go-hello"
+  # PORT: "2025"
+  # DOCKER_IMAGE_BUILD: "true"
+  # UNIT_TEST_ENABLE: "true"
+  # GO_UNIT_TEST_SHELL: "go test -v ./..."
